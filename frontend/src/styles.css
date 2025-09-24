@@ -1,0 +1,21 @@
+/* styles.css */
+
+/* Keyframes for the loading spinner */
+@keyframes scaling {
+  0%, 100% { transform: scale(0.2); background-color: #D3D3D3; }
+  40% { transform: scale(1); background-color: #A9A9A9; }
+  50% { transform: scale(1); background-color: #696969; }
+}
+
+/* In your existing <style> tag or a separate CSS file */
+svg {
+  width: 20px; 
+  height: 20px;
+  transition: all 0.2s ease; /* Smooth transitions for hover effects */
+}
+
+/* Optional: Hover effect for interactivity */
+svg:hover {
+  transform: scale(1.1); /* Slight scale on hover */
+}
+

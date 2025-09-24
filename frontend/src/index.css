@@ -1,0 +1,69 @@
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background-color: #f4f7fa;
+}
+
+.app-container {
+  display: flex;
+  height: 100vh;
+}
+
+.global-sidebar {
+  width: 60px;
+  background-color: #333333;
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  transition: width 0.3s ease;
+}
+
+.global-sidebar-nav-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  position: relative;
+  text-decoration: none;
+  color: #ffffff69;
+}
+
+.global-sidebar-nav-link:hover {
+  color: #ffffff;
+}
+
+.global-sidebar-nav-link.active {
+  border-left: 2px solid #ffffff;
+  color: #ffffff;
+}
+
+.tooltip {
+  visibility: hidden;
+  width: 120px;
+  background-color: #0d1a2e;
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 5px 0;
+  position: absolute;
+  z-index: 1;
+  left: 110%;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.global-sidebar-nav-link:hover .tooltip {
+  visibility: visible;
+  opacity: 1;
+}
+
+.content-area {
+  flex-grow: 1;
+  overflow-y: auto;
+  height: 100vh;
+}
