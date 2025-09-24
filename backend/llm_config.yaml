@@ -1,0 +1,41 @@
+defaults:
+  temperature: 0.6
+  max_tokens: 512
+  model: gpt-4o-mini
+
+providers:
+  together:
+    api_key: "YOUR_TOGETHER_KEY"
+    url: "https://api.together.xyz/v1/chat/completions" 
+    models:
+      - deepseek-ai/DeepSeek-R1-Distill-Llama-70B-free
+
+  ollama:
+    url: "http://localhost:11434/api/generate"
+    models:
+      - llama3.1:8b
+
+  openai:
+    api_key: "YOUR_TOGETHER_KEY"
+    url: "https://api.openai.com/v1/chat/completions"
+    models:
+      - gpt-4o-mini
+
+  gemini:
+    api_key: "YOUR_GEMINI_KEY"
+    url: "https://generativelanguage.googleapis.com/v1beta"
+    models:
+      - gemini-2.5-flash
+
+  openrouter:
+    api_key: "YOUR_OPENROUTER_KEY"
+    url: "https://openrouter.ai/api/v1/chat/completions"
+    models:
+      - openai/gpt-oss-20b:free
+
+  perplexity:
+    api_key: "YOUR_PERPLEXITY_KEY"
+    url: "https://api.perplexity.ai/chat/completions"
+    models:
+      - sonar
+      
